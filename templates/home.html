@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nirvami - Chronic Kidney Disease Prediction</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      /* layered background: semi-transparent white overlay to lighten the image */
+      background: linear-gradient(rgba(255, 255, 255, 0.87), rgba(255, 255, 255, 0.8)), url("{{ url_for('static', filename='images/Kidneys.jpg') }}") center/cover no-repeat fixed;
+      color: #1e293b;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+    .container {
+      text-align: center;
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1 {
+      color: #1e3a8a;
+      font-size: 2.3rem;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 40px;
+      color: #334155;
+    }
+    .btn {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #1e40af;
+      transform: scale(1.05);
+    }
+    footer {
+      margin-top: 110px;
+      padding: 15px;
+      background: #1e3a8a;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🧠 Nirvami - AI CKD Detection System
+  </header>
+
+  <div class="container">
+    <h1>Early Detection for Chronic Kidney Disease</h1>
+    <p>
+      Chronic Kidney Disease (CKD) affects millions globally and is often detected too late.
+      <br><br>
+      <strong>Nirvami</strong> leverages the power of AI and Machine Learning to analyze simple health parameters
+      — like blood urea, glucose levels, anemia, and more — to predict CKD risk early and accurately.
+      <br><br>
+      Empowering healthcare with technology for timely prevention and better lives.
+    </p>
+
+    <a href="/Prediction" class="btn">🚀 Start Prediction</a>
+  </div>
+
+  <footer>
+    © 2025 Nirvami | Built with ❤️ using Flask & Machine Learning
+  </footer>
+
+</body>
+</html>
